@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>document</title>
+</head>
+<body>
+
+    <div class="library">
+        <h1 id="page-title">My Library</h1>
+        <button id="add-btn" command="show-modal" commandfor="my-dialog">Add Book</button>
+
+        
+
+        
+
+    </div>
+    <dialog id="my-dialog">
+        <form id="add-form"  method="dialog">
+            <label for="newTitle">Title: </label>
+            <input type="text" id="newTitle" name="newTitle">
+            <label for="newAuthor">Author: </label>
+            <input type="text" id="newAuthor" name="newAuthor">
+            <label for="newPages">Pages: </label>
+            <input type="text" id="newPages" name="newPages">
+            <label for="newRead">Read? </label>
+            <input type="checkbox" id="newRead" name="newRead">
+            <input type="submit" value="Submit">
+
+        </form>
+    </dialog>
+</body>
+</html>
